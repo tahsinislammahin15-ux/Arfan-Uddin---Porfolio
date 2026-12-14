@@ -1,0 +1,8 @@
+import {createRoot} from 'react-dom/client';
+import App from './App.tsx';
+import { initGA4 } from './lib/analytics';
+import './index.css';
+
+initGA4();
+
+createRoot(document.getElementById('root')!).render(<App />);

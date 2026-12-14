@@ -1,0 +1,10 @@
+# Robots.txt for Arfan Digital Zone (Md Arfan Uddin Sheikh)
+# https://[placeholder_domain]
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://[placeholder_domain]/sitemap.xml
